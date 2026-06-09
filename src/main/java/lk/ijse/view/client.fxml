@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.Controller.ClientController">
+   <children>
+      <Text layoutX="189.0" layoutY="33.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Auction System">
+         <font>
+            <Font size="31.0" />
+         </font>
+      </Text>
+      <Button layoutX="215.0" layoutY="48.0" mnemonicParsing="false" text="Disconnect" />
+      <Label layoutX="37.0" layoutY="80.0" text="Vintage Watch" />
+      <Label layoutX="170.0" layoutY="79.0" prefHeight="18.0" prefWidth="110.0" />
+      <TextArea layoutX="69.0" layoutY="113.0" prefHeight="200.0" prefWidth="460.0" />
+      <TextField layoutX="52.0" layoutY="341.0" promptText="Bid Amount" />
+      <Button layoutX="232.0" layoutY="341.0" mnemonicParsing="false" text="Place Bid" />
+      <Label layoutX="37.0" layoutY="47.0" prefHeight="26.0" prefWidth="130.0" />
+   </children>
+</AnchorPane>
